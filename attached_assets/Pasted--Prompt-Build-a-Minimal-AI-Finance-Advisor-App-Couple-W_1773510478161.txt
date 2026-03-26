@@ -1,0 +1,214 @@
+**Prompt: Build a Minimal AI Finance Advisor App (Couple Wealth Builder)**
+
+Create a minimal, aesthetic, mobile-first Progressive Web App (PWA) that acts as a smart AI finance advisor and wealth builder for two users: Khushi and Mukund. The app must be installable on a phone, work offline, and sync to the cloud when internet becomes available.
+
+**User Context**
+
+Location: Goa (Siolim)
+Users: Khushi and Mukund
+
+Current finances:
+
+* Monthly salary income: ₹37,600
+* Khushi savings: ₹38,000
+* Mukund savings: ₹5,000
+* Rent: ₹8,000 per month
+* Rent deposit: ₹8,000
+* Mobile EMI: ₹3,400 monthly
+* iPad cost: ₹32,000 (can be saved gradually)
+* Vehicle expenses: petrol and servicing
+* Additional expenses: electricity, groceries, fruit/diet, household, travel, lifestyle
+
+Financial goal:
+Build **₹30,00,000 wealth within 3 years**.
+
+Budget framework:
+
+* Essentials: 55%
+* Lifestyle / travel: 25%
+* Investment / savings: 10%
+* Buffer: remaining
+
+---
+
+**App Type**
+
+Create a **Minimal Aesthetic Smart Finance Manager PWA** with gamified wealth building.
+
+Must support:
+
+* Offline-first functionality
+* Installable to phone home screen
+* Local data storage
+* Cloud sync when internet returns
+* Google Sheets backup
+* Receipt image storage
+
+---
+
+**Core Features**
+
+1. **Dashboard**
+   Display:
+
+* Net worth
+* Monthly spending
+* Remaining budget
+* Daily safe spending limit
+* Progress toward ₹30,00,000 goal
+* Wealth level progression
+
+2. **Add Transaction**
+   Fields:
+
+* Amount
+* Category
+* User (Khushi or Mukund)
+* Type (Income / Expense / Saving)
+* Payment mode
+* Receipt photo upload
+* Notes
+* Date
+
+3. **Expense Categories**
+   Essentials:
+
+* Rent
+* Electricity
+* Groceries
+* Fruit/Diet
+* Household
+* Petrol
+* EMI
+
+Lifestyle:
+
+* Travel
+* Café
+* Fun
+* Shopping
+
+Savings / Investment:
+
+* SIP
+* Gold
+* Emergency fund
+
+Income:
+
+* Salary
+* Studio income
+* Passive income
+
+4. **AI Budget Intelligence**
+   Automatically calculate:
+
+* Daily safe spending limit
+* Budget overspending alerts
+* Category spending insights
+* Monthly spending comparison
+
+Example alerts:
+
+* "Petrol spending increased 20% this month."
+* "You are likely to exceed grocery budget."
+
+5. **Gamified Wealth Builder**
+   Add wealth levels:
+   Level 1: Beginner (< ₹50k)
+   Level 2: Starter (> ₹50k)
+   Level 3: Saver (> ₹1L)
+   Level 4: Investor (> ₹3L)
+   Level 5: Wealth Builder (> ₹10L)
+
+Add streaks:
+
+* No-spend day streak
+* Saving streak
+
+Add missions:
+
+* Build ₹70k emergency fund
+* Start SIP
+* Reach ₹1L savings
+
+6. **Investment Tracker**
+   Track:
+
+* SIP investments
+* Gold investments
+* Liquid fund holdings
+
+Show:
+
+* Invested amount
+* Current value
+* Estimated return
+
+7. **Passive Income Tracker**
+   Allow entry of monthly passive income sources.
+
+Show:
+
+* Monthly passive income total
+* Passive income growth over time.
+
+8. **Net Worth Dashboard**
+   Calculate automatically:
+   Net worth = Savings + Investments + Income − Expenses.
+
+9. **Analytics**
+   Include charts:
+
+* Spending by category
+* Monthly spending comparison
+* Khushi vs Mukund spending.
+
+10. **Reports**
+    Allow export of:
+
+* Monthly financial report
+* CSV or Excel file
+* Receipt images folder.
+
+11. **Cloud Backup**
+    Sync transactions to **Google Sheets** automatically using a webhook.
+
+Sheet columns:
+Date | Amount | Type | User | Category | Note
+
+12. **Data Storage**
+    Use:
+
+* Local browser storage for offline data
+* Cloud sync for backup.
+
+13. **Design Style**
+    Minimal aesthetic interface:
+
+* white background
+* simple cards
+* soft shadows
+* mobile-first layout
+* very fast input flow.
+
+14. **Navigation**
+    App should contain only 4 sections:
+
+* Dashboard
+* Add Transaction
+* Insights
+* Reports
+
+---
+
+**Goal of the App**
+
+Help Khushi and Mukund:
+
+* track daily spending
+* avoid unnecessary expenses
+* grow savings
+* build ₹30,00,000 wealth within 3 years.
+
+The app should behave like a **minimal AI financial advisor + wealth building game for couples.**
